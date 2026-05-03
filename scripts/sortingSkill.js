@@ -2,8 +2,8 @@
 
 (function() {
   document.addEventListener("DOMContentLoaded", function() {
-      // Show front-end skills by default
-      filterSkills('frontEnd');
+      // Show back-end skills by default
+      filterSkills('backEnd');
   });
 
   function filterSkills(category) {
