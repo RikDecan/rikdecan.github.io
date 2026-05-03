@@ -69,14 +69,14 @@
   
   .form-container .form-group input:focus {
     outline: none;
-    border-color: rgba(72, 216, 213, 0.4);
-    box-shadow: 0 0 0 3px rgba(72, 216, 213, 0.05);
+    border-color: rgba(37, 99, 235, 0.55);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
   }
   
   .form-container .form-group textarea:focus {
     outline: none;
-    border-color: rgba(72, 216, 213, 0.4);
-    box-shadow: 0 0 0 3px rgba(72, 216, 213, 0.05);
+    border-color: rgba(37, 99, 235, 0.55);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
   }
   
   .form-container .form-submit-btn {
@@ -87,8 +87,8 @@
     color: white;
     font-weight: 500;
     width: 100%;
-    background: rgba(72, 216, 213, 0.15);
-    border: 1px solid rgba(72, 216, 213, 0.2);
+    background: rgba(37, 99, 235, 0.18);
+    border: 1px solid rgba(37, 99, 235, 0.35);
     padding: 0.75rem 1.5rem;
     font-size: 1rem;
     gap: 8px;
@@ -99,10 +99,10 @@
   }
   
   .form-container .form-submit-btn:hover {
-    background: rgba(72, 216, 213, 0.25);
-    border-color: rgba(72, 216, 213, 0.4);
+    background: rgba(37, 99, 235, 0.28);
+    border-color: rgba(37, 99, 235, 0.55);
     transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(72, 216, 213, 0.1);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.15);
   }
 
 /* Responsive Design for Contact Form */
@@ -179,7 +179,7 @@
   .form-container .form-group input:focus,
   .form-container .form-group textarea:focus {
     transform: none; /* Remove scale on small screens */
-    border-color: rgba(72, 216, 213, 0.5);
+    border-color: rgba(37, 99, 235, 0.55);
   }
   
   .form-container .form-group textarea {

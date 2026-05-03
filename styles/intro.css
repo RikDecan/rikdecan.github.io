@@ -16,22 +16,22 @@
   justify-content: center;
   align-items: center;
   flex-direction: row;
-  border-radius: 24px;
+  border-radius: 28px;
   margin: 0 2rem;
   padding: 3rem;
-  background: rgba(50, 140, 193, 0.1);
+  background: var(--secondary-bg);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(50, 140, 193, 0.2);
-  box-shadow: 0 25px 50px -12px rgba(50, 140, 193, 0.1);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
 }
 #myPicture{
   border-radius: 50%;
   height: 280px; 
   width: 280px;
   object-fit: cover;
-  border: 4px solid var(--accent-color);
+  border: 3px solid var(--border-color);
   transition: all 0.3s ease;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
 }
 
 #myPicture:hover{
@@ -69,93 +69,58 @@
 
 /* -#-    SKILLS   -#- */
 
-
-progress {
-  width: 220px;
-  height: 8px;
-  appearance: none;
-  -webkit-appearance: none;
-  border: none;
-  border-radius: 6px;
-  background-color: rgba(72, 216, 213, 0.2);
-}
-
-/* Styling the progress bar inside the progress element */
-progress::-webkit-progress-bar {
-  border-radius: 6px;
-  background-color: rgba(72, 216, 213, 0.2);
-}
-
-/* Styling the progress bar fill inside the progress element */
-progress::-webkit-progress-value {
-  border-radius: 6px;
-  background: linear-gradient(90deg, var(--accent-color), var(--secondary-accent));
-}
-
-/* Styling the progress bar fill inside the progress element for Firefox */
-progress::-moz-progress-bar {
-  border-radius: 6px;
-  background: linear-gradient(90deg, var(--accent-color), var(--secondary-accent));
-}
-
-/* Same orange color for all skill categories */
-.skill[data-category="frontEnd"] progress::-webkit-progress-value {
-  background: linear-gradient(90deg, var(--tertiary-accent), #fbbf24);
-}
-
-.skill[data-category="backEnd"] progress::-webkit-progress-value {
-  background: linear-gradient(90deg, var(--tertiary-accent), #fbbf24);
-}
-
-.skill[data-category="tools"] progress::-webkit-progress-value {
-  background: linear-gradient(90deg, var(--tertiary-accent), #fbbf24);
-}
-
-
-.progWrapper img{
-  height: 40px; 
-  width: auto;
-  margin-right: 25px; /* Adjust the margin as needed */
-
-}
-
 .wrapperSkills{
   margin-left: 2rem;
   width: 45%;
   padding: 0;
-  height: 600px;
+  min-height: 520px;
   position: relative;
 }
-.progWrapper {
+
+.skill-row {
   display: flex;
   align-items: center;
-  margin-top: 35px;
-  position: relative;
-
+  gap: 1rem;
+  margin-top: 1rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  transition: border-color 0.2s ease, background 0.2s ease;
 }
 
-.progress-section {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  margin-left: 15px;
+.skill-row:hover {
+  border-color: rgba(37, 99, 235, 0.35);
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.skill-icon-circle {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #000000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+}
+
+.skill-icon-circle img {
+  height: 26px;
+  width: auto;
+  max-width: 32px;
+  object-fit: contain;
 }
 
 .skill-name {
   font-family: "Space Grotesk", sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 500;
-  color: var(--text);
-  margin-bottom: 8px;
+  color: var(--text-primary);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   text-align: left;
-}
-
-
-.progressValue {
-  margin-left: 10px; /* Adjust the margin as needed */
-  color: #eeede4;
-  font-size: 25px;
-  font-weight: 500;
 }
 
 
@@ -176,41 +141,36 @@ progress::-moz-progress-bar {
 
 .filter-buttonsForSkills button{ 
   font-family: "Inter", sans-serif;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 500;
   color: var(--text-secondary);
-  padding: 0.75rem 1.5rem;
+  padding: 0.65rem 1.35rem;
   margin: 0 0.5rem 1rem 0;
-  border: 1px solid rgba(217, 131, 16, 0.3);
-  background-color: rgba(217, 131, 16, 0.1);
-  border-radius: 12px;
-  /* cursor: pointer; */
+  border: 1px solid var(--border-color);
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 999px;
   transition: all 0.2s ease;
   backdrop-filter: blur(10px);
 }
 
 .filter-buttonsForSkills button:hover{
-  color: white;
-  transform: translateY(-2px);
+  color: var(--text-primary);
+  border-color: rgba(37, 99, 235, 0.45);
+  transform: translateY(-1px);
 }
 
-.filter-buttonsForSkills button[data-filter="frontEnd"]:hover{
-  background-color: var(--tertiary-accent);
-  border-color: var(--tertiary-accent);
-}
-
-.filter-buttonsForSkills button[data-filter="backEnd"]:hover{
-  background-color: var(--tertiary-accent);
-  border-color: var(--tertiary-accent);
-}
-
-.filter-buttonsForSkills button[data-filter="tools"]:hover{
-  background-color: var(--tertiary-accent);
-  border-color: var(--tertiary-accent);
+.filter-buttonsForSkills button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 .skill h3{
-  color: #be7643;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
 }
 
 /* Media query for smaller screens */
@@ -222,8 +182,7 @@ progress::-moz-progress-bar {
   margin-bottom: 15px;
 }
 .wrapperIntro{
-  background: rgb(34,34,34);
-  background: linear-gradient(180deg, rgba(34,34,34,0.5) 0%,rgba(108, 158, 144, 0.3) 25%, rgba(67,105,94, 0.3) 75%, rgba(34,34,34,0.5) 100%);
+  background: var(--secondary-bg);
   margin: 0px 25px 0px 25px;
 
 }
@@ -264,58 +223,36 @@ progress::-moz-progress-bar {
   font-size: 16px ;
 }
 .wrapperSkills{
-  border-radius: 35px;
+  border-radius: 24px;
   width: 90%;
   display: block;
-  margin: 0 auto; /* Center the image horizontally */
+  margin: 0 auto;
+  min-height: auto;
 }
 
-/* Hide progress bars on mobile for cleaner look */
-.progWrapper .progress-section progress {
-  display: none;
-}
-
-.progWrapper .progressValue {
-  display: none;
-}
-
-/* Adjust layout without progress bars */
-.progWrapper .progress-section {
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-}
-
-.progWrapper {
-  justify-content: flex-start;
-  gap: 1rem;
+.skill-row {
+  margin-top: 0.75rem;
 }
 }
 
 /* Media query for even smaller screens */
 @media only screen and (max-width: 480px) {
-  /* Ensure progress bars stay hidden on very small screens */
-  .progWrapper .progress-section progress {
-    display: none !important;
+  .skill-row {
+    padding: 0.5rem 0.65rem;
+    margin-top: 0.5rem;
   }
 
-  .progWrapper .progressValue {
-    display: none !important;
+  .skill-icon-circle {
+    width: 38px;
+    height: 38px;
   }
-  
-  /* Further optimize layout for very small screens */
-  .progWrapper {
-    padding: 0.5rem;
-    margin-bottom: 0.5rem;
-  }
-  
-  .progWrapper img {
-    width: 30px;
-    height: 30px;
+
+  .skill-icon-circle img {
+    height: 22px;
   }
   
   .skill-name {
-    font-size: 0.9rem;
+    font-size: 0.72rem;
   }
 }
 

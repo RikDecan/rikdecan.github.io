@@ -1,5 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700&family=Share+Tech+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 
 * {
@@ -13,7 +12,7 @@ html {
 }
 
 ::selection {
-  background-color: rgba(59, 130, 246, 0.3);
+  background-color: rgba(37, 99, 235, 0.35);
   color: var(--text-primary);
 }
 body {
@@ -21,39 +20,38 @@ body {
  font-weight: 400;
  line-height: 1.6;
 
-  --text: #ffffff;
-  --background: #131e2c;
-  --primary: #328cc1;
-  --secondary: #d98310;
-  --accent: #48d8d5;
-  
-  /* Derived colors for consistency */
-  --primary-bg: #131e2c;
-  --secondary-bg: rgba(50, 140, 193, 0.1);
-  --accent-color: #328cc1;
-  --accent-hover: #2a7ba8;
-  --secondary-accent: #48d8d5;
-  --secondary-accent-hover: #3bc5c2;
-  --tertiary-accent: #d98310;
-  --tertiary-accent-hover: #c0740e;
-  --text-primary: #ffffff;
-  --text-secondary: rgba(255, 255, 255, 0.9);
-  --text-muted: rgba(255, 255, 255, 0.6);
-  --border-color: rgba(255, 255, 255, 0.1);
+  --text: #f5f5f5;
+  --background: #050505;
+  --surface: #1a1a1a;
+  --surface-elevated: #242424;
+  /* Deep blue accent system */
+  --primary: #2563eb;
+  --primary-muted: rgba(37, 99, 235, 0.45);
+  --secondary: #737373;
+  --accent: #3b82f6;
+
+  --primary-bg: #050505;
+  --secondary-bg: rgba(255, 255, 255, 0.04);
+  --accent-color: #2563eb;
+  --accent-hover: #1d4ed8;
+  --secondary-accent: #525252;
+  --secondary-accent-hover: #404040;
+  --tertiary-accent: #2563eb;
+  --tertiary-accent-hover: #1d4ed8;
+  --text-primary: #fafafa;
+  --text-secondary: rgba(255, 255, 255, 0.82);
+  --text-muted: rgba(255, 255, 255, 0.52);
+  --border-color: rgba(255, 255, 255, 0.08);
   --dot-size: 1px;
   --dot-space: 24px;
-  
-  background: 
-    radial-gradient(circle at 20% 80%, rgba(50, 140, 193, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(72, 216, 213, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 40% 40%, rgba(217, 131, 16, 0.05) 0%, transparent 50%),
+
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 20%, rgba(255, 255, 255, 0.06) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 85% 75%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.04) 0%, transparent 45%),
     linear-gradient(90deg, var(--background) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
     linear-gradient(var(--background) calc(var(--dot-space) - var(--dot-size)), transparent 1%) center / var(--dot-space) var(--dot-space),
     var(--background);
-
-    
-    /* animation: scroll 500s linear infinite; */
-  /* background-image: url(/sources/images/wavey-fingerprint.svg); */
   }
 
 
@@ -140,29 +138,20 @@ body * {
   display: hidden;
 }
 
-/* Colorful accent classes */
-.accent-blue {
+/* Section title accents — monochrome + deep blue highlight */
+.accent-blue,
+.accent-green,
+.accent-orange,
+.accent-purple {
   color: var(--primary);
-  background: linear-gradient(135deg, var(--primary), #4a9fd1);
+  background: linear-gradient(135deg, #93c5fd 0%, var(--primary) 55%, #1e40af 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-.accent-green {
-  color: var(--accent);
-  background: linear-gradient(135deg, var(--accent), #5ee0dd);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.accent-orange {
-  color: var(--secondary);
-  background: linear-gradient(135deg, var(--secondary), #e99520);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+.text-accent-muted {
+  color: rgba(147, 197, 253, 0.95);
 }
 
 /* Global Responsive Design */
@@ -171,7 +160,7 @@ body * {
 @media screen and (max-width: 1024px) {
   html {
     scroll-behavior: smooth;
-    -webkit-tap-highlight-color: rgba(72, 216, 213, 0.2);
+    -webkit-tap-highlight-color: rgba(37, 99, 235, 0.25);
   }
   
   body {

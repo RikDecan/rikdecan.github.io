@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Select elements to animate
     const elementsToAnimate = document.querySelectorAll(
-        '.intro, .projects, .experience, .recommendations, .reachOutWrapper, .article22, .timeline-item, .testimonial-card, .wrapperIntro, .progWrapper'
+        '.intro, .projects, .experience, .recommendations, .reachOutWrapper, .article22, .timeline-item, .testimonial-card, .wrapperIntro, .skill-row'
     );
 
     // Add animation classes and observe elements
@@ -44,10 +44,9 @@ document.addEventListener('DOMContentLoaded', function() {
         item.style.setProperty('--animation-delay', `${index * 0.2}s`);
     });
 
-    // Special handling for skill progress bars
-    const progressBars = document.querySelectorAll('.progWrapper');
-    progressBars.forEach((bar, index) => {
-        bar.style.setProperty('--animation-delay', `${index * 0.1}s`);
+    const skillRows = document.querySelectorAll('.skill-row');
+    skillRows.forEach((row, index) => {
+        row.style.setProperty('--animation-delay', `${index * 0.1}s`);
     });
 
     // Special handling for testimonial cards

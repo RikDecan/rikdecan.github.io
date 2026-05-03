@@ -78,32 +78,17 @@
   transition-delay: var(--animation-delay, 0s);
 }
 
-/* Progress bars animation */
-.progWrapper.scroll-animate {
+/* Skill rows animation */
+.skill-row.scroll-animate {
   opacity: 0;
   transform: translateX(-40px);
   transition: all 0.7s ease-out;
   transition-delay: var(--animation-delay, 0s);
 }
 
-.progWrapper.scroll-animate.animate-in {
+.skill-row.scroll-animate.animate-in {
   opacity: 1;
   transform: translateX(0);
-}
-
-/* Progress bar fill animation */
-.progWrapper.animate-in progress {
-  animation: fillProgress 1.5s ease-out forwards;
-  animation-delay: calc(var(--animation-delay, 0s) + 0.3s);
-}
-
-@keyframes fillProgress {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
 }
 
 /* Wrapper intro special animation */
@@ -135,10 +120,10 @@
 }
 
 .header.scrolled {
-  background: rgba(19, 30, 44, 0.95);
+  background: rgba(10, 10, 10, 0.92);
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(50, 140, 193, 0.2);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
 }
 
 /* Typewriter completion effect - DISABLED */

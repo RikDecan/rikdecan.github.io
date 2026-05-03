@@ -46,8 +46,8 @@
     font-weight: 600;
     color: var(--text-secondary);
     padding: 1rem 2rem;
-    border: 2px solid rgba(50, 140, 193, 0.3);
-    background: linear-gradient(135deg, rgba(50, 140, 193, 0.1), rgba(50, 140, 193, 0.05));
+    border: 1px solid var(--border-color);
+    background: rgba(255, 255, 255, 0.03);
     border-radius: 50px;
     /* cursor: pointer; */
     transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
@@ -117,9 +117,9 @@ display: none;
     --link-icon-opacity: 0;
     position: relative;
     border-radius: 24px;
-    background: linear-gradient(135deg, rgba(50, 140, 193, 0.08), rgba(72, 216, 213, 0.05));
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(147, 197, 253, 0.05));
     backdrop-filter: blur(25px);
-    border: 2px solid rgba(50, 140, 193, 0.15);
+    border: 2px solid rgba(37, 99, 235, 0.15);
     /* box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12); */
     transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     overflow: hidden;
@@ -219,8 +219,8 @@ display: none;
     font-weight: 600;
     font-size: 1rem;
     padding: 0.75rem 1.5rem;
-    background: rgba(50, 140, 193, 0.1);
-    border: 2px solid rgba(50, 140, 193, 0.3);
+    background: rgba(37, 99, 235, 0.1);
+    border: 2px solid rgba(37, 99, 235, 0.3);
     border-radius: 50px;
     transition: all 0.3s ease;
     position: relative;
@@ -254,7 +254,7 @@ display: none;
   }
   
   .article22 a:focus {
-    outline: 1px dotted #eeede4;
+    outline: 1px dotted rgba(255, 255, 255, 0.45);
   }
   
   .article22 a .icon {
@@ -277,8 +277,8 @@ display: none;
 
   .article22:hover{
     transform: translateY(-8px) scale(1.02);
-    background: linear-gradient(135deg, rgba(50, 140, 193, 0.15), rgba(72, 216, 213, 0.1));
-    border-color: rgba(50, 140, 193, 0.4);
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.15), rgba(147, 197, 253, 0.1));
+    border-color: rgba(37, 99, 235, 0.4);
     /* box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2); */
   }
   
@@ -292,13 +292,11 @@ display: none;
   }
 
   .article22.categoryPrograms:hover{
-      border-color: rgba(16, 185, 129, 0.6);
-      /* box-shadow: 0 25px 50px rgba(16, 185, 129, 0.2); */
+      border-color: rgba(37, 99, 235, 0.45);
   }
 
   .article22.categoryOther:hover{
-      border-color: rgba(245, 158, 11, 0.6);
-      /* box-shadow: 0 25px 50px rgba(245, 158, 11, 0.2); */
+      border-color: rgba(37, 99, 235, 0.45);
   }
   
   
@@ -451,8 +449,8 @@ display: none;
 
   .github-cta-button:hover {
     transform: translateY(-2px);
-    /* box-shadow: 0 12px 40px rgba(50, 140, 193, 0.2); */
-    /* background: linear-gradient(135deg, var(--accent), var(--primary)); */
+    border-color: rgba(37, 99, 235, 0.45);
+    background: rgba(37, 99, 235, 0.12);
   }
 
   .github-cta-button .github-icon {
